@@ -1,12 +1,12 @@
 {
-  "name": "@thinkcode/judge-worker",
+  "name": "judge-worker",
   "version": "0.0.1",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/worker.ts",
-    "build": "tsc",
-    "start": "tsc && node dist/worker.js",
+    "dev": "node init && tsx watch src/worker.ts",
+    "build": "node init && tsc",
+    "start": "node init && tsc && node dist/worker.js",
     "clean": "rm -rf dist node_modules"
   },
   "dependencies": {
